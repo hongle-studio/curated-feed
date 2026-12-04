@@ -5,7 +5,7 @@
   <id>tag:dingdian.workers.dev,2026:curated-feed</id>
   <link rel="self" href="https://newsletter-feed.dingdian.workers.dev/curated"/>
   <link href="https://newsletter-feed.dingdian.workers.dev/curated"/>
-  <updated>2026-12-04T17:22:13Z</updated>
+  <updated>2026-12-04T23:22:58Z</updated>
   <author><name>丁點助理精选</name></author>
   <entry>
     <title>为什么人工智能崩盘是意料之中的事</title>
@@ -5583,5 +5583,21 @@ Jeff Bezos 掌舵 Amazon 时，公司的核心价值观之一是“第一天文�
 为一款管钱的应用增添亲切感</p><p>-
 “你有待收款：+$2,193.10”
 用具体的美元金额展示使用价值</p>]]></content>
+  </entry>
+  <entry>
+    <title>【Stratechery】关于智能体的疑问（Stratechery 本周回顾）</title>
+    <id>tag:dingdian.workers.dev,2026:news-stratechery-agent-questions-2026-12-04</id>
+    <updated>2026-12-04T18:05:17.000Z</updated>
+    <author><name>Stratechery</name></author>
+    <link href="https://newsletter-feed.dingdian.workers.dev/curated"/>
+    <content type="html"><![CDATA[<p><strong>来源：</strong>Stratechery</p><p><strong>原文标题：</strong>【Stratechery】Agent Questions (This Week in Stratechery)</p><p><strong>入选方向：</strong>10、3</p><p><strong>入选理由：</strong>Stratechery 本周精选三篇：智能体商务与定义之争（现有定义太窄、盯当代指标太短视，智能体商务的本质是搭购物车而非完成购买，Meta 机会最大）、亚马逊全栈打法（AWS CEO Matt Garman 访谈加新开源权重模型 Ergo，算力商品化正是 AWS 打了 20 年的仗）、清洗与政治（Sharp China 谈中国清洗与黄仁勋听证、芯片管制）；方向 10 AI/智能体、3 营销，对丁总做外贸智能体获客与跟智能体商务线有直接参照；同栏目 11 月 20 日一期已入选。</p><hr/><p>2026 年 11 月 30 日当周 Stratechery 精选内容，涵盖商业与定义、Amazon 的全栈策略，以及清洗与政治。</p><p>2026 年第 49 期：智能体之问</p><p>2026 年 12 月 4 日，星期五</p><p>欢迎回到《Stratechery 本周回顾》！</p><p>下面是我们本周最喜欢的几篇内容。</p><p>商业与定义。2022 年的《数据与定义》是我最喜欢的 Stratechery 文章之一。Ben 在文中细读 Apple 广告政策的具体措辞，探讨了其应用跟踪透明度（ATT）政策调整所带来的广泛影响。与 2022 年那次分析不同，本周的 Stratechery 专栏文章迎接了另一项挑战：当描述“智能体商业”这一领域的各种说法都不够准确时，我们该如何理解其中的消费者行为？Ben 认为，现有定义过于狭隘，而依赖当下的衡量指标则目光短浅。我们在本周《Sharp Tech》的第一个小时里全面讨论了这些问题，也谈到了各类机构、分析师和听众的质疑：他们并不相信“智能体商业”如今已举足轻重，或未来会变得重要。——Andrew Sharp</p><p>Amazon 的全栈策略。本周 Stratechery 对 AWS 首席执行官 Matt Garman 的访谈提前一周录制，因此几乎涵盖了 Amazon 智能体基础设施策略的所有组成部分，唯独漏掉了一项：本周意外发布的 Ergo，一个看起来能力相当出色的新开放权重模型。周三的更新补上了这一环，不仅介绍了 Ergo 的问世，也讨论了 AWS 整体战略逻辑的连贯性。如果算力服务最终成为同质化竞争的生意，那与 AWS 过去 20 年占据主导地位的业务也并无太大不同，而这家公司已经着手在未来几十年沿用类似的打法。——AS</p><p>清洗与政治。本周《Sharp China》内容丰富，而且免费开放收听。节目一开始，Bill 和我便从一个切口谈起，观察中共各层级持续不断的清洗。与经济长期低迷的报道相伴而来的，是中国官僚体系可能陷入瘫痪、反馈机制可能失灵，而对干部腐败的严厉整肃，更让人明确联想到 50 年前毛泽东统治时期的情形。随后，我们转向美国的风波：黄仁勋记得什么、又不记得什么，成了本周的焦点。两党围绕芯片问题的激愤可能加剧地缘政治动荡：随着漏洞被突然堵上、中国的人工智能进展受到重创，中国政府可能别无选择，只能采取自己的政策升级措施。——AS</p><p>Stratechery 专栏文章与更新</p><p>智能体商业与购物车构建——人们误解了智能体商业：重点并不在于购买本身；未来在于拥有一个能解决问题、还能帮你组好购物车的伙伴，而这也是 Meta 的重大机遇。</p><p>Eero Enterprise、人工智能软件范式、人工智能颠覆软件的中间道路——人工智能软件将与人类编写的软件有根本区别；对前沿人工智能实验室而言，真正的市场机遇在于率先将其交付给用户。</p><p>AWS re:Invent、结构性安全、Ergo——AWS 在年度重大发布中，围绕如何有效提供智能体计算服务，展现出了格外连贯的思路；更棒的是，还一并推出了一个新的开放权重模型。</p><p>对话 AWS 首席执行官 Matt Garman：AWS 的过去与未来——与 AWS 首席执行官 Matt Garman 探讨 AWS 的建设历程，以及如何打造面向人工智能的 AWS。</p>]]></content>
+  </entry>
+  <entry>
+    <title>【Mindful】在自己的身体里找到归属感：12分钟冥想</title>
+    <id>tag:dingdian.workers.dev,2026:news-mindful-belong-in-your-own-body-2026-12-04</id>
+    <updated>2026-12-04T21:16:47.000Z</updated>
+    <author><name>Mindful</name></author>
+    <link href="https://newsletter-feed.dingdian.workers.dev/curated"/>
+    <content type="html"><![CDATA[<p><strong>来源：</strong>Mindful</p><p><strong>原文标题：</strong>【Mindful】Belong in Your Own Body | 12 Minute Meditation</p><p><strong>入选方向：</strong>11、1</p><p><strong>入选理由：</strong>Sean Fargo 带一节 12 分钟身体冥想，专治节日孤独感：不假装一切都好，而是回到身体感受，用温暖、好奇与关怀直面孤独与疏离；练习目标三点——借身体感受落地、不用评判地接纳难受情绪、培养归属感并把关怀延伸给同样孤单的人；方向 11 健康、1 个人成长，同栏目此前感恩脑科学等 3 篇已入选。</p><hr/><p>Sean Fargo 带来一段温和的身体觉察练习，引导我们以温暖和关怀面对节日期间的孤独。</p><p>本周冥想：《节日感到孤独时的身体觉察冥想》，由 Sean Fargo 带领</p><p>本周的嘉宾是 Sean Fargo。节日可能唤起种种情绪，无论独自度过，还是身边有人相伴，我们许多人依然会感到孤独。在这段练习中，Sean 引导我们回到一个始终能让我们找到归属的地方：自己的身体。我们不必假装一切都好，而是去感受此刻真实的状态，以温暖、好奇和关怀面对孤独与疏离。这段练习旨在帮助你：</p><p>通过觉察身体的感受，让自己安定下来</p><p>不带评判地面对孤独和其他难以承受的情绪</p><p>培养归属感，并将关怀传递给同样感到孤独的人</p><p>Sean Fargo 是 Mindfulness Exercises 的创始人，曾为 PG&amp;E、Reddit 和 DocuSign 等公司的世界顶尖高管教授冥想。他曾是一名佛教僧人，也曾在 Spirit Rock 冥想中心与 Jack Kornfield 及其他冥想老师共事。</p>]]></content>
   </entry>
 </feed>
