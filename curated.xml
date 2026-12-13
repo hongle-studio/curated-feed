@@ -5,7 +5,7 @@
   <id>tag:dingdian.workers.dev,2026:curated-feed</id>
   <link rel="self" href="https://newsletter-feed.dingdian.workers.dev/curated"/>
   <link href="https://newsletter-feed.dingdian.workers.dev/curated"/>
-  <updated>2026-12-13T17:23:05Z</updated>
+  <updated>2026-12-13T23:23:47Z</updated>
   <author><name>丁點助理精选</name></author>
   <entry>
     <title>为什么人工智能崩盘是意料之中的事</title>
@@ -6230,5 +6230,16 @@ Samara 今年 28 岁，住在纽约。只要我对自己哪怕有一丁点不自
     <author><name>Semafor Flagship</name></author>
     <link href="https://newsletter-feed.dingdian.workers.dev/curated"/>
     <content type="html"><![CDATA[<p><strong>来源：</strong>Semafor Flagship</p><p><strong>原文标题：</strong>🟡 Holiday Gift Guide</p><p><strong>入选方向：</strong>8、2、1</p><p><strong>入选理由：</strong>Semafor 节日书单推荐三本商业与金融书，每本都附作者自述：Robin Wigglesworth《A Fabulous Debt》讲全球债券市场——股市那个无聊的哥哥今年一点都不无聊，债市发脾气推高全球收益率，对投资者是好消息、对高负债国家却越来越难受（方向 8 投资，与丁总定投组合里利率与债券的定价逻辑直接相关）；Mike Bird《The Land Trap》讲现代土地所有权经济学——土地如何成为全球金融体系的关键、同时驱动社会问题与地缘政治，通胀回归的另一个元凶是美国乃至全球住房市场罕见的低迷，买家、卖家与建筑商罕见地同陷痛苦（方向 8 投资，对判断房价与资产配置是现成框架）；Robbie Whelan《The House of Mouse》是迪士尼与长期 CEO Bob Iger 的非授权传记与公司史——Iger 曾是迪士尼许多人的安全毯，教训是拖延不可避免之事越久、越不为变化做准备，变化真正到来时就越难受（方向 2 产品、1 个人成长）。同栏目每日简讯合集多次剔除，本篇是三本书的作者自述合集、非简讯深度。</p><hr/><p>节日送礼正热，我们觉得这是个好机会，推荐三位我们 Semafor 很欣赏的作者的书。我们问他们：各自所写的主题，告诉了我们当下商业与金融世界的什么？一如既往，我们也附了购书链接，方便你把他们的论点读全。</p><p>1. 《A Fabulous Debt》（一笔绝妙的债务）</p><p>Robin Wigglesworth 著《A Fabulous Debt》。这位《金融时报》Alphaville 博客编辑所写的全球债券市场史与分析赢得一片好评：《泰晤士报》的经济学专栏作者称它「极好读，充满人物、色彩与轶事」，有着「好莱坞惊悚片的节奏，情节事件加速冲向高潮」。</p><p>用 Robin 的话说：「股市那个无聊的哥哥，今年一点都不无聊。债券市场以它一贯低调的标准来看，简直是大发了一通脾气，把全球各地的收益率都推高了。这对投资者是好消息——对一个写了这个极其强大、又出人意料地色彩斑斓的市场的历史的人来说也是——但对一大批背负沉重债务的国家来说，这正变得极其难受。」</p><p>2. 《The Land Trap》（土地陷阱）</p><p>Mike Bird 著《The Land Trap》。Bird 现为《Works in Progress》的执行编辑——这本刊物是 Flagship 的长期宠儿。他这本讲现代土地所有权经济学的书，被《卫报》称为「大师级的入门之作」；书中他勾勒了土地如何变得对全球金融体系至关重要，又如何同时驱动社会问题与地缘政治。</p><p>用 Mike 的话说：「经济学家、记者与政策制定者没完没了地训诫人们，说经济的真实状况其实相当强劲——这些话全落在了聋子的耳朵里……通胀的猛烈回归，通常被归咎于官方数据与末日情绪之间的落差。但还有另一个元凶。在美国——就像在世界大多数地方一样——住房市场正处于一种罕见的低迷状态。很难再找到一个国家，能让买家、卖家与建筑商如此罕见地团结在痛苦之中。」</p><p>3. 《The House of Mouse》（米老鼠之家）</p><p>Robbie Whelan 著《The House of Mouse》。这本迪士尼与其长期 CEO Bob Iger 的非授权传记与公司史，《纽约时报》指出它对传主「有时并不客气」，但《Business Insider》的一位评论者写道，它「会吸引迪士尼粉丝与商业领袖」。</p><p>用 Robbie 的话说：「Iger 曾是迪士尼许多人的安全毯，抛光得锃亮、又令人熟悉。但迪士尼过去几十年的一条教训是：在美国企业界，你拖延不可避免之事越久、越不为变化做准备，当变化真正到来时，事情就越难受。」</p>]]></content>
+  </entry>
+  <entry>
+    <title>免费研讨会：如何评估一个 AI 智能体（Muse）</title>
+    <id>tag:dingdian.workers.dev,2026:news-bytebytego-free-workshop-how-to-evaluate-an-ai-agent-claude-code-2026-12-13</id>
+    <updated>2026-12-13T17:11:33.000Z</updated>
+    <author><name>ByteByteGo</name></author>
+    <link href="https://substack.com/redirect/bf6370a1-bc7c-43a5-b697-c0cf81de64f1"/>
+    <content type="html"><![CDATA[<p><strong>来源：</strong>ByteByteGo</p><p><strong>原文标题：</strong>Free workshop: How to Evaluate an AI Agent (Muse)</p><p><strong>入选方向：</strong>10、16、2</p><p><strong>入选理由：</strong>ByteByteGo 免费直播研讨会，主题是给 AI 智能体写评估（evals）——Anthropic 首席产品官 Mike Krieger 说这是最该教给人们的一件事，写评估已成为工程师与产品经理的核心技能、并进入 Anthropic、Meta、Google 的面试流程，却几乎没有正式培训（方向 10 AI/智能体技术与工具、16 Agent Harness 好的案例：测试前先定义成功与失败、核实智能体实际做了什么而非它声称做了什么、让评分器不被看似有说服力的答案蒙骗，正是丁总个人 AI 系统与外贸智能体交付里可直接套用的验收框架；方向 2 产品：主讲人是 Salesforce 产品管理高级总监、负责把大规模 AI 智能体做成可上生产的产品线）。研讨会 12 月 15 日太平洋时间中午 12 点直播 45 分钟（北京时间 12 月 16 日凌晨 4 点），Zoom 进行，免费报名。</p><p><strong>原文链接：</strong><a href="https://substack.com/redirect/bf6370a1-bc7c-43a5-b697-c0cf81de64f1">https://substack.com/redirect/bf6370a1-bc7c-43a5-b697-c0cf81de64f1</a></p><hr/><p>「如果说有一件事是我们能教给人们的，那就是：写评估（evals）大概是最重要的事。」——Mike Krieger（Anthropic 首席产品官）</p><p>写评估正在成为工程师和产品经理的一项核心技能。事实上，它如今已是 Anthropic、Meta 和 Google 面试流程的一部分。但关于如何培养这项技能，正式的培训却少之又少。</p><p>12 月 15 日太平洋时间中午 12 点，我们将举办一场免费直播研讨会，主讲人是 Manjeet Singh——Salesforce 产品管理高级总监，也是我们最畅销的课程《AI Evals in Practice》（AI 评估实战）的创作者。</p><p>你将学到如何：</p><p>✔️ 在测试一个智能体之前，先定义什么算成功、什么算失败
+✔️ 核实智能体实际上做了什么，而不只是它声称自己做了什么
+✔️ 确保你的评分器（grader）不会被一个看似有说服力的答案蒙骗</p><p>📅 12 月 15 日（周二）太平洋时间中午 12 点（45 分钟，北京时间 12 月 16 日凌晨 4 点）
+💻 Zoom 直播</p><p>本场研讨会由 Manjeet Singh 主讲，他是 Salesforce 的高级总监。Manjeet 负责的产品线让大规模 AI 智能体具备上生产的能力：智能体评估、可观测性与自动优化。他在初创公司和大型企业拥有 25 年以上的工程师与 AI 产品负责人经验。</p>]]></content>
   </entry>
 </feed>
